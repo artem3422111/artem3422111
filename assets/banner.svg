@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0b0718"/>
+      <stop offset="0.55" stop-color="#0d0819"/>
+      <stop offset="1" stop-color="#140a2a"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#a970ff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#a970ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#6be3ff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#6be3ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nameGrad" x1="72" y1="150" x2="560" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f5f0ff"/>
+      <stop offset="0.6" stop-color="#c9a8ff"/>
+      <stop offset="1" stop-color="#6be3ff"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#ffffff" stroke-opacity="0.035"/>
+    </pattern>
+    <linearGradient id="cardBorder" x1="800" y1="88" x2="1208" y2="312" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a970ff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#6be3ff" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="400" fill="url(#bg)"/>
+  <rect width="1280" height="400" fill="url(#grid)"/>
+  <circle cx="1080" cy="40" r="300" fill="url(#glow1)"/>
+  <circle cx="140" cy="380" r="260" fill="url(#glow2)"/>
+
+  <!-- left -->
+  <rect x="72" y="66" width="292" height="34" rx="17" fill="#a970ff" fill-opacity="0.12" stroke="#a970ff" stroke-opacity="0.45"/>
+  <circle cx="92" cy="83" r="4" fill="#6be3ff"/>
+  <text x="106" y="88" fill="#d7c4ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="2.2">PRODUCT ENGINEER · FULL-STACK</text>
+
+  <text x="70" y="188" fill="url(#nameGrad)" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="86" font-weight="800" letter-spacing="-3">Artem</text>
+  <text x="74" y="236" fill="#b7a9d9" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="21" font-weight="500">Строю продукты от идеи до продакшена — solo.</text>
+
+  <!-- chips -->
+  <g font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600">
+    <rect x="72" y="280" width="98" height="34" rx="10" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="121" y="302" fill="#d9cfee" text-anchor="middle">React 19</text>
+
+    <rect x="180" y="280" width="108" height="34" rx="10" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="234" y="302" fill="#d9cfee" text-anchor="middle">TypeScript</text>
+
+    <rect x="298" y="280" width="88" height="34" rx="10" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="342" y="302" fill="#d9cfee" text-anchor="middle">FastAPI</text>
+
+    <rect x="396" y="280" width="110" height="34" rx="10" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="451" y="302" fill="#d9cfee" text-anchor="middle">PostgreSQL</text>
+  </g>
+
+  <text x="74" y="356" fill="#7c7099" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14">@artem3422111</text>
+  <text x="184" y="356" fill="#7c7099" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14">·</text>
+  <text x="196" y="356" fill="#a79ac4" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14">WebSocket · Docker · Nginx · Telegram Bots</text>
+
+  <!-- code card -->
+  <rect x="790" y="86" width="418" height="228" rx="18" fill="#0a0614" fill-opacity="0.82" stroke="url(#cardBorder)"/>
+  <circle cx="816" cy="112" r="5" fill="#ff7ad9"/>
+  <circle cx="834" cy="112" r="5" fill="#ffd166"/>
+  <circle cx="852" cy="112" r="5" fill="#7ef0b0"/>
+  <text x="1182" y="117" fill="#7c7099" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" text-anchor="end">profile.ts</text>
+  <line x1="790" y1="132" x2="1208" y2="132" stroke="#ffffff" stroke-opacity="0.08"/>
+
+  <g font-family="'JetBrains Mono', Consolas, monospace" font-size="13.5">
+    <text x="816" y="166" fill="#a970ff">const</text>
+    <text x="862" y="166" fill="#e9e0ff">profile</text>
+    <text x="922" y="166" fill="#a970ff">=</text>
+    <text x="938" y="166" fill="#d9cfee">{</text>
+
+    <text x="834" y="192" fill="#6be3ff">role</text>
+    <text x="874" y="192" fill="#d9cfee">:</text>
+    <text x="888" y="192" fill="#9be7a8">"Product Engineer"</text>
+    <text x="1032" y="192" fill="#d9cfee">,</text>
+
+    <text x="834" y="218" fill="#6be3ff">stack</text>
+    <text x="882" y="218" fill="#d9cfee">:</text>
+    <text x="896" y="218" fill="#d9cfee">[</text>
+    <text x="906" y="218" fill="#9be7a8">"React"</text>
+    <text x="964" y="218" fill="#d9cfee">,</text>
+    <text x="976" y="218" fill="#9be7a8">"FastAPI"</text>
+    <text x="1052" y="218" fill="#d9cfee">],</text>
+
+    <text x="834" y="244" fill="#6be3ff">shipping</text>
+    <text x="902" y="244" fill="#d9cfee">:</text>
+    <text x="916" y="244" fill="#9be7a8">"idea → production"</text>
+    <text x="1080" y="244" fill="#d9cfee">,</text>
+
+    <text x="834" y="270" fill="#6be3ff">solo</text>
+    <text x="874" y="270" fill="#d9cfee">:</text>
+    <text x="888" y="270" fill="#ff9bdf">true</text>
+    <text x="924" y="270" fill="#d9cfee">,</text>
+
+    <text x="816" y="294" fill="#d9cfee">};</text>
+  </g>
+</svg>
